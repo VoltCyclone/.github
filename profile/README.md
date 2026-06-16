@@ -1,32 +1,64 @@
+<div align="center">
+
+<img src="https://resources.voltcyclone.info/logos/logo-color.png" alt="Volt Cyclone" width="280">
+
 # Volt Cyclone
 
-Welcome to Volt Cyclone — Empowering Innovation in Electronics Development.
+**Empowering innovation in electronics development.**
 
-![Volt Cyclone Logo](https://resources.voltcyclone.info/voltcyclonelogo.png)
+High-performance embedded firmware, FPGA gateware, and hardware tooling —
+from concept to production.
+
+</div>
+
+---
 
 ## Who We Are
-Volt Cyclone is a cutting-edge electronics development company dedicated to delivering high-performance solutions for startups and enterprises. Our team of experts brings ideas to life, from concept to production, with a focus on quality, speed, and innovation.
+
+Volt Cyclone builds low-level systems where hardware and software meet: bare-metal
+firmware, FPGA designs, and the host tooling that drives them. We focus on the
+hard parts — USB, PCIe, and real-time input paths — with an emphasis on quality,
+speed, and reliability.
 
 ## What We Do
-- **Embedded Systems Development**
-- **Firmware Engineering**
-- **Product Testing & Validation**
-- **Custom PCB Design & Prototyping**
-- **IoT Solutions & Integration**
 
-## Contact Us
-- Email: [info@voltcyclone.com](mailto:info@voltcyclone.com)
-- GitHub: [github.com/voltcyclone](https://github.com/voltcyclone)
+- **Embedded Systems & Firmware Engineering**
+- **FPGA & Gateware Design**
+- **USB & PCIe Tooling**
+- **Product Testing & Validation**
+- **IoT & Connected Devices**
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [**Hurra**](https://github.com/VoltCyclone/Hurra-v3) | USB HID firmware for capturing, replaying, and injecting humanized input. [Documentation](https://hurra.voltcyclone.info) |
+| [**hurra-app**](https://github.com/VoltCyclone/hurra-app) | The host-side companion application for the Hurra device family. |
+| [**PCILeechFWGenerator**](https://github.com/VoltCyclone/PCILeechFWGenerator) | Generates PCIe DMA firmware from real donor hardware. [Documentation](https://pcileechfwgenerator.voltcyclone.info) |
+| [**HurricaneFPGA**](https://github.com/VoltCyclone/HurricaneFPGA) | HID injection for FPGA devices. |
+| [**Input-injection-testbench**](https://github.com/VoltCyclone/Input-injection-testbench) | Tooling for evaluating input-injection device behavior. |
 
 ## Technologies We Use
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white)
+![ARM](https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-B71C1C?style=for-the-badge&logo=v&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F6821F?style=for-the-badge&logo=cloudflare&logoColor=white)
 
+## Contact
+
+- Web: [voltcyclone.info](https://voltcyclone.info)
+- Email: [info@voltcyclone.info](mailto:info@voltcyclone.info)
+- GitHub: [github.com/VoltCyclone](https://github.com/VoltCyclone)
+
 ---
 
-> "Innovation, reliability, and speed — that's the Volt Cyclone promise."
+<div align="center">
 
----
+> *"Innovation, reliability, and speed — that's the Volt Cyclone promise."*
 
-© {2025} Volt Cyclone. All rights reserved.
+© 2026 Volt Cyclone. All rights reserved.
+
+</div>
