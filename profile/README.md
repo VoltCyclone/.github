@@ -57,8 +57,6 @@ speed, and reliability.
 
 <div align="center">
 
-> *"Innovation, reliability, and speed — that's the Volt Cyclone promise."*
-
 © 2026 Volt Cyclone. All rights reserved.
 
 </div>
