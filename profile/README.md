@@ -4,8 +4,6 @@
 
 # Volt Cyclone
 
-**Empowering innovation in electronics development.**
-
 High-performance embedded firmware, FPGA gateware, and hardware tooling —
 from concept to production.
 
