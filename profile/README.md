@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://resources.voltcyclone.info/logos/logo-color.png" alt="Volt Cyclone" width="280">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://resources.voltcyclone.info/logos/readme-dark.png">
+  <img src="https://resources.voltcyclone.info/logos/readme-light.png" alt="Volt Cyclone" width="320">
+</picture>
 
 # Volt Cyclone
 
