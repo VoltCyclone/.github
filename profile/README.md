@@ -34,9 +34,9 @@ speed, and reliability.
 | Project | Description |
 |---|---|
 | [**Hurra**](https://github.com/VoltCyclone/Hurra-v3) | USB HID firmware for capturing, replaying, and injecting humanized input. [Documentation](https://hurra.voltcyclone.info) |
+| [**hurra-fpga**](https://github.com/VoltCyclone/hurra-fpga) | HID injection using fpga devices. |
 | [**hurra-app**](https://github.com/VoltCyclone/hurra-app) | The host-side companion application for the Hurra device family. |
 | [**PCILeechFWGenerator**](https://github.com/VoltCyclone/PCILeechFWGenerator) | Generates PCIe DMA firmware from real donor hardware. [Documentation](https://pcileechfwgenerator.voltcyclone.info) |
-| [**HurricaneFPGA**](https://github.com/VoltCyclone/HurricaneFPGA) | HID injection for FPGA devices. |
 | [**Input-injection-testbench**](https://github.com/VoltCyclone/Input-injection-testbench) | Tooling for evaluating input-injection device behavior. |
 
 ## Technologies We Use
